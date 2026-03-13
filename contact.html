@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Kasmaal Forum - reach out to us for inquiries, partnerships, or to join our community in Uganda." />
+  <title>Contact Us | Kasmaal Forum</title>
+  <link rel="icon" type="image/jpeg" href="images/3.jpg" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">KASMAAL FORUM</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/3.jpg" alt="Kasmaal Forum Logo" />
+        <div class="nav-logo-text">KASMAAL <span class="text-gold">FORUM</span></div>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-primary"><i class="fas fa-handshake"></i> Join Us</a>
+        </div>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact <span>Us</span></h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span class="current">Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section section-padding">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge"><i class="fas fa-envelope"></i> Reach Out</div>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p class="section-subtitle">Have questions, want to join, or looking to partner with us? We'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info Card -->
+        <div class="contact-info fade-in-left">
+          <h3>Contact Information</h3>
+          <p>Fill out the form and our team will get back to you within 24 hours.</p>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Our Location</h4>
+              <p>Kampala, Uganda</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email Us</h4>
+              <p>info@kasmaalforum.org</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+256 XXX XXX XXX</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://www.facebook.com/kashmaalforum" target="_blank" class="contact-social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/kashmaalforum" target="_blank" class="contact-social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://twitter.com/kashmaalforum" target="_blank" class="contact-social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="contact-social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form fade-in-right">
+          <h3>Send Us a Message</h3>
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Your last name" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+256 XXX XXX XXX" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a subject</option>
+                <option value="general">General Inquiry</option>
+                <option value="membership">Membership / Join Us</option>
+                <option value="partnership">Partnership / Collaboration</option>
+                <option value="volunteer">Volunteer</option>
+                <option value="donation">Donation / Support</option>
+                <option value="event">Event Inquiry</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" placeholder="Tell us how we can help you..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-cobalt form-submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section style="padding: 0;">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255281.19891889916!2d32.4593909!3d0.3175614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbc0f90af5965%3A0x1c8431e4cf4e3bc4!2sKampala%2C%20Uganda!5e0!3m2!1sen!2s!4v1679000000000!5m2!1sen!2s"
+      width="100%"
+      height="400"
+      style="border:0; display:block;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Kasmaal Forum Location - Kampala, Uganda">
+    </iframe>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Join Our <span class="highlight">Community</span> Today</h2>
+        <p>Be part of a movement that's empowering the Somali community in Uganda. Together, we can build a brighter future.</p>
+        <div class="cta-buttons">
+          <a href="about.html" class="btn btn-primary"><i class="fas fa-info-circle"></i> About Us</a>
+          <a href="services.html" class="btn btn-secondary"><i class="fas fa-th-large"></i> Our Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="nav-logo">
+            <img src="images/3.jpg" alt="Kasmaal Forum Logo" />
+            <div class="nav-logo-text">KASMAAL <span class="text-gold">FORUM</span></div>
+          </a>
+          <p>Kasmaal Forum of Ideas is committed to providing an open space for the people to think, elaborate, and debate ideas that influence and shape transformations across the region.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-column">
+          <h4>Programs</h4>
+          <a href="services.html">Youth Education</a>
+          <a href="services.html">Community Forums</a>
+          <a href="services.html">Cultural Events</a>
+          <a href="services.html">Leadership Training</a>
+        </div>
+        <div class="footer-column">
+          <h4>Contact Info</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <p>Kampala, Uganda</p>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <p>info@kasmaalforum.org</p>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <p>+256 XXX XXX XXX</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <a href="index.html">Kasmaal Forum</a>. All Rights Reserved. | Thinking Beyond</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top"><i class="fas fa-chevron-up"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
